@@ -9,7 +9,7 @@
 <body>
 
 <div class="topbar">
-  <div>🇧🇼 Botswana · 🇳🇦 Namibia · 🇲🇿 Mozambique · 🇿🇼 Zimbabwe</div>
+  <div>Botswana · Namibia · Mozambique · Zimbabwe</div>
   <div><a href="branches.html">Branch Locator</a> · <a href="trade.html">Trade Login</a> · <a href="contact.html">Help</a></div>
 </div>
 
@@ -36,20 +36,47 @@
 </div>
 
 <section>
+  <div class="slideshow">
+    <div class="slide active">
+      <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1400&q=80" alt="Workshop service bay">
+      <div class="caption"><h3>For workshops and garages</h3><p>Parts sourcing built around the way a workshop orders.</p></div>
+    </div>
+    <div class="slide">
+      <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=1400&q=80" alt="Heavy-duty truck fleet">
+      <div class="caption"><h3>For fleet operators</h3><p>Volume pricing and scheduled deliveries for truck fleets.</p></div>
+    </div>
+    <div class="slide">
+      <img src="https://images.unsplash.com/photo-1625047509248-ec889cbff17f?auto=format&fit=crop&w=1400&q=80" alt="Mechanic working">
+      <div class="caption"><h3>For resellers</h3><p>Wholesale pricing across 60,000+ lines with branch stock visibility.</p></div>
+    </div>
+    <div class="slide">
+      <img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=1400&q=80" alt="Auto parts warehouse">
+      <div class="caption"><h3>Stock across four countries</h3><p>Thirty-plus branches holding stock close to your workshop.</p></div>
+    </div>
+    <button class="prev" aria-label="Previous slide">‹</button>
+    <button class="next" aria-label="Next slide">›</button>
+    <div class="dots"></div>
+  </div>
+</section>
+
+<section>
   <div class="grid2">
     <div class="card">
       <span class="badge">EXISTING CUSTOMERS</span>
       <h3 style="font-size:18px;margin-bottom:10px">Trade Login</h3>
+      <p style="color:#5a6b82;font-size:13px;margin-bottom:14px">Sign in to see trade pricing, order history and branch stock.</p>
       <form class="contact-form" data-fake-submit>
         <div><label>Account Number or Email</label><input type="text" required></div>
         <div><label>Password</label><input type="password" required></div>
         <button type="submit" class="btn btn-navy">Sign In</button>
       </form>
+      <p style="font-size:12px;margin-top:12px;color:#5a6b82">Forgot your password? Contact your account manager or call the head office.</p>
     </div>
 
     <div class="card">
       <span class="badge">NEW CUSTOMERS</span>
       <h3 style="font-size:18px;margin-bottom:10px">Apply for a Trade Account</h3>
+      <p style="color:#5a6b82;font-size:13px;margin-bottom:14px">Applications are reviewed within two business days.</p>
       <form class="contact-form" data-fake-submit>
         <div><label>Business Name</label><input type="text" required></div>
         <div><label>Contact Person</label><input type="text" required></div>
@@ -67,6 +94,15 @@
             <option>Workshop / Garage</option><option>Fleet Operator</option><option>Reseller</option><option>Other</option>
           </select>
         </div>
+        <div><label>Monthly parts spend (optional)</label>
+          <select>
+            <option value="">Select range</option>
+            <option>Under P10,000</option>
+            <option>P10,000 – P50,000</option>
+            <option>P50,000 – P200,000</option>
+            <option>Over P200,000</option>
+          </select>
+        </div>
         <button type="submit" class="btn btn-primary">Submit Application</button>
       </form>
     </div>
@@ -74,15 +110,175 @@
 </section>
 
 <section>
-  <div class="section-title">Trade Benefits</div>
-  <div class="section-sub">Why workshops across Southern Africa choose TAG-LOCOMOTIVES.</div>
+  <div class="section-title">Trade benefits</div>
+  <div class="section-sub">What a trade account gives you that a retail purchase does not.</div>
   <div class="grid3">
-    <div class="card"><div class="cat-icon">💰</div><h3>Trade Pricing</h3><p>Discounted rates on 60,000+ product lines.</p></div>
-    <div class="card"><div class="cat-icon">📄</div><h3>Credit Terms</h3><p>Flexible payment terms for approved accounts.</p></div>
-    <div class="card"><div class="cat-icon">📦</div><h3>Bulk Ordering</h3><p>Fast reorder history and quote requests.</p></div>
-    <div class="card"><div class="cat-icon">🏬</div><h3>Branch Stock</h3><p>Visibility across all 30+ regional branches.</p></div>
-    <div class="card"><div class="cat-icon">👤</div><h3>Account Manager</h3><p>Dedicated contact for your business.</p></div>
-    <div class="card"><div class="cat-icon">🛡️</div><h3>25,000 km Warranty</h3><p>Genuine parts backed by manufacturer warranty.</p></div>
+    <div class="card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=80" alt="Invoices and pricing">
+      <h3>Trade pricing</h3>
+      <p>Discounted rates on 60,000+ product lines. Pricing is set per account based on volume and payment history.</p>
+    </div>
+    <div class="card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1554224154-26032ffc0d07?auto=format&fit=crop&w=800&q=80" alt="Credit terms">
+      <h3>Credit terms</h3>
+      <p>Approved accounts can order on account, with monthly invoices and agreed payment terms.</p>
+    </div>
+    <div class="card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=800&q=80" alt="Bulk ordering">
+      <h3>Bulk ordering</h3>
+      <p>Save order lists, reorder previous baskets, and request quotes on large part runs.</p>
+    </div>
+    <div class="card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=800&q=80" alt="Branch stock">
+      <h3>Branch stock</h3>
+      <p>See stock held at your local branch and at neighbouring branches across the network.</p>
+    </div>
+    <div class="card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=80" alt="Account manager">
+      <h3>Account manager</h3>
+      <p>A named contact for your business, available by phone or email during business hours.</p>
+    </div>
+    <div class="card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=800&q=80" alt="Genuine part warranty">
+      <h3>25,000 km warranty</h3>
+      <p>Genuine parts carry the standard manufacturer warranty. Aftermarket parts carry their own terms.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">How to open an account</div>
+  <div class="section-sub">Four steps from application to your first trade order.</div>
+  <div class="grid4">
+    <div class="card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=600&q=80" alt="Submit application">
+      <h3>1. Submit application</h3>
+      <p>Complete the form above with your business details and, if you have one, your company registration number.</p>
+    </div>
+    <div class="card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=600&q=80" alt="Account review">
+      <h3>2. Account review</h3>
+      <p>We check your business details and set your trade pricing tier. Most applications are reviewed within two business days.</p>
+    </div>
+    <div class="card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=600&q=80" alt="Account manager introduction">
+      <h3>3. Meet your account manager</h3>
+      <p>You are introduced to a named contact who handles your account and can answer parts questions directly.</p>
+    </div>
+    <div class="card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=600&q=80" alt="First trade order">
+      <h3>4. Place your first order</h3>
+      <p>Order online, by phone or at the counter. Trade pricing applies automatically once you sign in.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">Trade account pricing example</div>
+  <div class="section-sub">What a trade account changes on a typical order.</div>
+  <div class="grid2">
+    <div class="card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=800&q=80" alt="Brake pads">
+      <h3>Retail vs trade, example order</h3>
+      <p style="margin-top:8px"><strong>Brake pad set, front</strong> — Retail P950 · Trade from P850</p>
+      <p><strong>Oil filter</strong> — Retail P180 · Trade from P160</p>
+      <p><strong>Shock absorber, rear</strong> — Retail P1,750 · Trade from P1,580</p>
+      <p style="font-size:12px;margin-top:8px;color:#5a6b82">Trade rates depend on your account tier and payment history. Exact pricing is shown when you sign in.</p>
+    </div>
+    <div class="card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1632823471565-1ecdf5c6d7e5?auto=format&fit=crop&w=800&q=80" alt="Radiator">
+      <h3>What counts towards your tier</h3>
+      <p style="margin-top:8px">Monthly parts spend</p>
+      <p>Payment history</p>
+      <p>Length of trading relationship</p>
+      <p>Number of branches you buy from</p>
+      <p style="font-size:12px;margin-top:8px;color:#5a6b82">Tiers are reviewed every six months and adjusted automatically.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">Trade stock preview</div>
+  <div class="section-sub">A few lines that trade account holders can order today.</div>
+  <div class="grid4">
+    <div class="product">
+      <div class="thumb"><img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=600&q=80" alt="Brake pad set"></div>
+      <div class="body">
+        <h4>Brake Pad Set, Front</h4>
+        <span class="sku">TAG-BP-04465</span>
+        <span class="price">P850</span>
+        <span class="trade-note">Trade price</span>
+      </div>
+    </div>
+    <div class="product">
+      <div class="thumb"><img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=600&q=80" alt="Oil filter"></div>
+      <div class="body">
+        <h4>Oil Filter</h4>
+        <span class="sku">TAG-OF-90915</span>
+        <span class="price">P160</span>
+        <span class="trade-note">Trade price</span>
+      </div>
+    </div>
+    <div class="product">
+      <div class="thumb"><img src="https://images.unsplash.com/photo-1613214150384-6f4d4c8a0b8c?auto=format&fit=crop&w=600&q=80" alt="Shock absorber"></div>
+      <div class="body">
+        <h4>Shock Absorber, Rear</h4>
+        <span class="sku">TAG-SH-56210</span>
+        <span class="price">P1,580</span>
+        <span class="trade-note">Trade price</span>
+      </div>
+    </div>
+    <div class="product">
+      <div class="thumb"><img src="https://images.unsplash.com/photo-1635784063388-1e8f9d8a4d0f?auto=format&fit=crop&w=600&q=80" alt="Engine oil bottle"></div>
+      <div class="body">
+        <h4>Engine Oil 5W-30, 5L</h4>
+        <span class="sku">TAG-OIL-5W30</span>
+        <span class="price">P560</span>
+        <span class="trade-note">Trade price</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">Common questions</div>
+  <div class="section-sub">Answers from the trade desk.</div>
+  <div class="grid2">
+    <div class="card">
+      <h3>Who can open a trade account?</h3>
+      <p>Registered workshops, garages, fleet operators and resellers. You will need a business name and a contact person. Company registration details help speed up the review.</p>
+    </div>
+    <div class="card">
+      <h3>How long does approval take?</h3>
+      <p>Most applications are reviewed within two business days. Applications with full company details are usually approved faster.</p>
+    </div>
+    <div class="card">
+      <h3>Do I have to order online?</h3>
+      <p>No. You can order at the counter, by phone, or online. Trade pricing applies to all three channels once your account is active.</p>
+    </div>
+    <div class="card">
+      <h3>What are the payment terms?</h3>
+      <p>Payment terms are agreed when the account is opened and depend on your trading history. Statements are issued monthly.</p>
+    </div>
+    <div class="card">
+      <h3>Can I return parts?</h3>
+      <p>Yes, subject to the standard returns policy. Parts that have been fitted, painted or modified cannot be returned. Warranty claims are handled separately.</p>
+    </div>
+    <div class="card">
+      <h3>Can I buy for multiple branches?</h3>
+      <p>Yes. Multi-branch accounts can be set up so that each workshop location has its own order history while the account is managed centrally.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="trade">
+    <div>
+      <span class="badge">READY TO START</span>
+      <h2>Open a trade account today.</h2>
+      <p>Submit the application above, or call the head office to speak to the trade desk.</p>
+    </div>
+    <a href="contact.html" class="btn btn-navy">Contact the trade desk</a>
   </div>
 </section>
 
