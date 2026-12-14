@@ -1,0 +1,115 @@
+:root{
+  --navy:#0b1f3a; --accent:#e63946; --steel:#f4f6f9;
+  --ink:#1a1a2e; --muted:#5a6b82; --line:#dce3ec;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.5}
+a{text-decoration:none;color:inherit}
+img{max-width:100%}
+
+/* Top bar */
+.topbar{background:var(--navy);color:#cfd8e3;font-size:13px;padding:7px 24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+.topbar a{color:#fff}
+.topbar a:hover{color:var(--accent)}
+
+/* Header */
+header{background:#fff;border-bottom:1px solid var(--line);padding:14px 24px;display:flex;align-items:center;gap:24px;flex-wrap:wrap;position:sticky;top:0;z-index:50}
+.logo{font-weight:800;font-size:22px;letter-spacing:.5px;color:var(--navy)}
+.logo span{color:var(--accent)}
+nav{display:flex;gap:20px;font-size:14px;font-weight:600;color:var(--muted);flex-wrap:wrap}
+nav a:hover{color:var(--accent)}
+nav a.active{color:var(--navy)}
+.header-actions{margin-left:auto;display:flex;gap:12px;align-items:center}
+.btn{padding:9px 16px;border-radius:6px;font-weight:600;font-size:13px;cursor:pointer;border:none;display:inline-block}
+.btn-outline{background:#fff;border:1px solid var(--line);color:var(--ink)}
+.btn-outline:hover{border-color:var(--navy)}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c72e3b}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:#12305a}
+
+/* Hero */
+.hero{background:linear-gradient(120deg,#0b1f3a 0%,#12305a 60%,#1c4a86 100%);color:#fff;padding:48px 24px 56px}
+.hero-inner{max-width:1100px;margin:auto}
+.hero h1{font-size:34px;margin-bottom:8px}
+.hero p{color:#b9c7db;margin-bottom:26px;font-size:15px}
+.hero.compact{padding:34px 24px}
+.hero.compact h1{font-size:26px}
+
+/* Finder */
+.finder{background:#fff;color:var(--ink);border-radius:12px;padding:20px;box-shadow:0 12px 30px rgba(0,0,0,.25);display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.finder label{font-size:11px;font-weight:700;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:5px}
+.finder select,.finder input{width:100%;padding:10px;border:1px solid var(--line);border-radius:6px;font-size:13px;background:#fff}
+.finder .search-btn{grid-column:1/-1;background:var(--accent);color:#fff;border:none;padding:12px;border-radius:6px;font-weight:700;cursor:pointer;font-size:14px}
+.finder .search-btn:hover{background:#c72e3b}
+
+/* Sections */
+section{max-width:1100px;margin:auto;padding:44px 24px}
+.section-title{font-size:22px;font-weight:800;margin-bottom:6px}
+.section-sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{border:1px solid var(--line);border-radius:10px;padding:18px;background:#fff;transition:.15s}
+.card:hover{box-shadow:0 6px 18px rgba(11,31,58,.08);transform:translateY(-2px)}
+.card h3{font-size:15px;margin-bottom:6px}
+.card p{font-size:13px;color:var(--muted);line-height:1.5}
+.cat-icon{width:42px;height:42px;border-radius:8px;background:var(--steel);display:flex;align-items:center;justify-content:center;font-size:20px;margin-bottom:10px}
+
+/* Product card */
+.product{border:1px solid var(--line);border-radius:10px;padding:14px;background:#fff;display:flex;flex-direction:column;gap:8px}
+.product .thumb{background:var(--steel);height:120px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:32px}
+.product h4{font-size:14px}
+.product .sku{font-size:11px;color:var(--muted);font-family:monospace}
+.product .price{font-weight:800;color:var(--navy);font-size:15px;margin-top:auto}
+.product .trade-note{font-size:11px;color:var(--accent);font-weight:700}
+
+/* Filters */
+.catalog-layout{display:grid;grid-template-columns:240px 1fr;gap:24px}
+.filters{border:1px solid var(--line);border-radius:10px;padding:16px;height:fit-content;position:sticky;top:90px}
+.filters h4{font-size:13px;text-transform:uppercase;color:var(--muted);margin:14px 0 8px}
+.filters h4:first-child{margin-top:0}
+.filters label{display:flex;gap:8px;align-items:center;font-size:13px;margin-bottom:6px;cursor:pointer}
+.filters input[type=text]{width:100%;padding:9px;border:1px solid var(--line);border-radius:6px;font-size:13px}
+
+/* Trade banner */
+.trade{background:var(--steel);border-radius:12px;padding:28px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.trade h2{font-size:20px}
+.trade p{color:var(--muted);font-size:14px;margin-top:5px;max-width:520px}
+.badge{display:inline-block;background:#e6f0ff;color:var(--navy);font-size:11px;font-weight:700;padding:3px 8px;border-radius:20px;margin-bottom:8px}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;text-align:center}
+.stat b{font-size:28px;color:var(--navy);display:block}
+.stat span{font-size:13px;color:var(--muted)}
+
+/* Forms */
+form.contact-form{display:grid;gap:14px;max-width:600px}
+form.contact-form label{font-size:13px;font-weight:600;display:block;margin-bottom:5px}
+form.contact-form input,form.contact-form textarea,form.contact-form select{width:100%;padding:10px;border:1px solid var(--line);border-radius:6px;font-size:14px;font-family:inherit}
+form.contact-form textarea{min-height:120px;resize:vertical}
+form.contact-form button{margin-top:6px}
+
+/* Footer */
+footer{background:var(--navy);color:#a9b8cc;padding:40px 24px 24px;margin-top:40px}
+.footer-grid{max-width:1100px;margin:auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:28px;font-size:13px}
+.footer-grid h4{color:#fff;font-size:14px;margin-bottom:12px}
+.footer-grid a{display:block;margin-bottom:7px}
+.footer-grid a:hover{color:#fff}
+.footer-bottom{max-width:1100px;margin:28px auto 0;border-top:1px solid #24405f;padding-top:16px;font-size:12px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+/* Responsive */
+@media(max-width:900px){
+  .catalog-layout{grid-template-columns:1fr}
+  .filters{position:static}
+}
+@media(max-width:800px){
+  .finder,.grid2,.grid3,.grid4,.stats,.footer-grid{grid-template-columns:1fr 1fr}
+  nav{display:none}
+  .header-actions{margin-left:auto}
+}
+@media(max-width:500px){
+  .finder,.grid2,.grid3,.grid4,.stats,.footer-grid{grid-template-columns:1fr}
+  .hero h1{font-size:26px}
+}
