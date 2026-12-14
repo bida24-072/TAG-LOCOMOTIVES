@@ -9,7 +9,7 @@
 <body>
 
 <div class="topbar">
-  <div>🇧🇼 Botswana · 🇳🇦 Namibia · 🇲🇿 Mozambique · 🇿🇼 Zimbabwe</div>
+  <div>Botswana · Namibia · Mozambique · Zimbabwe</div>
   <div><a href="branches.html">Branch Locator</a> · <a href="trade.html">Trade Login</a> · <a href="contact.html">Help</a></div>
 </div>
 
@@ -30,30 +30,180 @@
 
 <div class="hero">
   <div class="hero-inner">
-    <h1>Find the right part — first time.</h1>
+    <h1>Find the right part, first time.</h1>
     <p>Over 60,000 product lines for passenger cars and heavy-duty trucks across Southern Africa.</p>
     <div class="finder">
       <div><label>Make</label><select id="make"><option value="">Select make</option><option>Toyota</option><option>Nissan</option><option>Volkswagen</option><option>Mercedes-Benz</option><option>Isuzu</option><option>Ford</option></select></div>
       <div><label>Model</label><select id="model"><option value="">Select model</option></select></div>
       <div><label>Year</label><select id="year"><option value="">Select year</option></select></div>
       <div><label>Part No. / Keyword</label><input id="keyword" type="text" placeholder="e.g. brake pad, 04465-..."></div>
-      <button class="search-btn">🔍 Search Parts</button>
+      <button class="search-btn">Search Parts</button>
     </div>
   </div>
 </div>
 
 <section>
+  <div class="slideshow">
+    <div class="slide active">
+      <img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=1400&q=80" alt="Auto parts warehouse shelves">
+      <div class="caption"><h3>60,000+ parts in stock</h3><p>Engine, brakes, suspension, body and more, sourced direct from manufacturers.</p></div>
+    </div>
+    <div class="slide">
+      <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1400&q=80" alt="Workshop service bay">
+      <div class="caption"><h3>Built for workshops</h3><p>Trade pricing, credit terms and branch stock visibility across four countries.</p></div>
+    </div>
+    <div class="slide">
+      <img src="https://images.unsplash.com/photo-1625047509248-ec889cbff17f?auto=format&fit=crop&w=1400&q=80" alt="Mechanic working on a vehicle">
+      <div class="caption"><h3>Genuine parts, genuine warranty</h3><p>Every genuine part carries a 25,000-kilometre warranty.</p></div>
+    </div>
+    <div class="slide">
+      <img src="https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=1400&q=80" alt="Car engine close-up">
+      <div class="caption"><h3>Heavy-duty and passenger</h3><p>Parts for cars, bakkies and commercial truck fleets.</p></div>
+    </div>
+    <button class="prev" aria-label="Previous slide">‹</button>
+    <button class="next" aria-label="Next slide">›</button>
+    <div class="dots"></div>
+  </div>
+</section>
+
+<section>
   <div class="section-title">Shop by Category</div>
-  <div class="section-sub">Engine, braking, suspension, body and more — sourced direct from manufacturers.</div>
+  <div class="section-sub">The main product groups we distribute.</div>
   <div class="grid4">
-    <a href="catalog.html?cat=engine" class="card"><div class="cat-icon">⚙️</div><h3>Engine Parts</h3><p>Pistons, gaskets, timing kits, filters.</p></a>
-    <a href="catalog.html?cat=brakes" class="card"><div class="cat-icon">🛑</div><h3>Brakes & Clutch</h3><p>Pads, discs, master cylinders, kits.</p></a>
-    <a href="catalog.html?cat=suspension" class="card"><div class="cat-icon">🔩</div><h3>Suspension</h3><p>Shocks, bushes, control arms, joints.</p></a>
-    <a href="catalog.html?cat=cooling" class="card"><div class="cat-icon">❄️</div><h3>Cooling System</h3><p>Radiators, water pumps, thermostats.</p></a>
-    <a href="catalog.html?cat=truck" class="card"><div class="cat-icon">🚚</div><h3>Heavy-Duty Truck</h3><p>Trailer and commercial vehicle parts.</p></a>
-    <a href="catalog.html?cat=body" class="card"><div class="cat-icon">🎨</div><h3>Body Panels & Paint</h3><p>Panels, bumpers, automotive paint.</p></a>
-    <a href="catalog.html?cat=lubricants" class="card"><div class="cat-icon">🛢️</div><h3>Lubricants</h3><p>Engine oils, greases, fluids.</p></a>
-    <a href="catalog.html?cat=tools" class="card"><div class="cat-icon">🧰</div><h3>Tools & Equipment</h3><p>Workshop tools and diagnostics.</p></a>
+    <a href="catalog.html?cat=engine" class="cat-tile">
+      <img src="https://images.unsplash.com/photo-1580983571126-3e4e2e2e3c1d?auto=format&fit=crop&w=600&q=80" alt="Engine parts">
+      <div class="body"><h3>Engine Parts</h3><p>Pistons, gaskets, timing kits, filters.</p></div>
+    </a>
+    <a href="catalog.html?cat=brakes" class="cat-tile">
+      <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=600&q=80" alt="Brake disc">
+      <div class="body"><h3>Brakes & Clutch</h3><p>Pads, discs, master cylinders, kits.</p></div>
+    </a>
+    <a href="catalog.html?cat=suspension" class="cat-tile">
+      <img src="https://images.unsplash.com/photo-1613214150384-6f4d4c8a0b8c?auto=format&fit=crop&w=600&q=80" alt="Suspension shock absorber">
+      <div class="body"><h3>Suspension</h3><p>Shocks, bushes, control arms, joints.</p></div>
+    </a>
+    <a href="catalog.html?cat=cooling" class="cat-tile">
+      <img src="https://images.unsplash.com/photo-1632823471565-1ecdf5c6d7e5?auto=format&fit=crop&w=600&q=80" alt="Radiator">
+      <div class="body"><h3>Cooling System</h3><p>Radiators, water pumps, thermostats.</p></div>
+    </a>
+    <a href="catalog.html?cat=truck" class="cat-tile">
+      <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=600&q=80" alt="Heavy duty truck">
+      <div class="body"><h3>Heavy-Duty Truck</h3><p>Trailer and commercial vehicle parts.</p></div>
+    </a>
+    <a href="catalog.html?cat=body" class="cat-tile">
+      <img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=600&q=80" alt="Car body panel">
+      <div class="body"><h3>Body Panels</h3><p>Panels, bumpers, automotive paint.</p></div>
+    </a>
+    <a href="catalog.html?cat=lubricants" class="cat-tile">
+      <img src="https://images.unsplash.com/photo-1635784063388-1e8f9d8a4d0f?auto=format&fit=crop&w=600&q=80" alt="Engine oil bottle">
+      <div class="body"><h3>Lubricants</h3><p>Engine oils, greases, fluids.</p></div>
+    </a>
+    <a href="catalog.html?cat=tools" class="cat-tile">
+      <img src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=600&q=80" alt="Workshop tools">
+      <div class="body"><h3>Tools & Equipment</h3><p>Workshop tools and diagnostics.</p></div>
+    </a>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">Featured Products</div>
+  <div class="section-sub">Popular parts in current stock. Trade account holders see their discounted rate at checkout.</div>
+  <div class="grid4">
+    <div class="product">
+      <div class="thumb"><img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=600&q=80" alt="Brake pad set"></div>
+      <div class="body">
+        <h4>Brake Pad Set, Front</h4>
+        <span class="sku">TAG-BP-04465</span>
+        <span class="price">P950</span>
+        <span class="trade-note">Trade price available</span>
+      </div>
+    </div>
+    <div class="product">
+      <div class="thumb"><img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=600&q=80" alt="Oil filter"></div>
+      <div class="body">
+        <h4>Oil Filter</h4>
+        <span class="sku">TAG-OF-90915</span>
+        <span class="price">P180</span>
+        <span class="trade-note">Trade price available</span>
+      </div>
+    </div>
+    <div class="product">
+      <div class="thumb"><img src="https://images.unsplash.com/photo-1613214150384-6f4d4c8a0b8c?auto=format&fit=crop&w=600&q=80" alt="Shock absorber"></div>
+      <div class="body">
+        <h4>Shock Absorber, Rear</h4>
+        <span class="sku">TAG-SH-56210</span>
+        <span class="price">P1,750</span>
+        <span class="trade-note">Trade price available</span>
+      </div>
+    </div>
+    <div class="product">
+      <div class="thumb"><img src="https://images.unsplash.com/photo-1635784063388-1e8f9d8a4d0f?auto=format&fit=crop&w=600&q=80" alt="Engine oil bottle"></div>
+      <div class="body">
+        <h4>Engine Oil 5W-30, 5L</h4>
+        <span class="sku">TAG-OIL-5W30</span>
+        <span class="price">P620</span>
+        <span class="trade-note">Trade price available</span>
+      </div>
+    </div>
+  </div>
+  <p style="text-align:center;margin-top:20px"><a href="catalog.html" class="btn btn-navy">View full catalog</a></p>
+</section>
+
+<section>
+  <div class="section-title">Featured Brands</div>
+  <div class="section-sub">Makes we stock parts for.</div>
+  <div class="grid3">
+    <a href="catalog.html?q=toyota" class="cat-tile">
+      <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=800&q=80" alt="Toyota vehicle">
+      <div class="body"><h3>Toyota</h3><p>Hilux, Corolla, Land Cruiser, Fortuner</p></div>
+    </a>
+    <a href="catalog.html?q=nissan" class="cat-tile">
+      <img src="https://images.unsplash.com/photo-1609521263047-f8f205293f24?auto=format&fit=crop&w=800&q=80" alt="Nissan vehicle">
+      <div class="body"><h3>Nissan</h3><p>Navara, NP200, X-Trail, Patrol</p></div>
+    </a>
+    <a href="catalog.html?q=volkswagen" class="cat-tile">
+      <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=800&q=80" alt="Volkswagen vehicle">
+      <div class="body"><h3>Volkswagen</h3><p>Polo, Golf, Amarok, Tiguan</p></div>
+    </a>
+    <a href="catalog.html?q=mercedes" class="cat-tile">
+      <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=800&q=80" alt="Mercedes-Benz vehicle">
+      <div class="body"><h3>Mercedes-Benz</h3><p>C-Class, E-Class, Sprinter, Actros</p></div>
+    </a>
+    <a href="catalog.html?q=isuzu" class="cat-tile">
+      <img src="https://images.unsplash.com/photo-1586767003402-8ade266deb64?auto=format&fit=crop&w=800&q=80" alt="Isuzu vehicle">
+      <div class="body"><h3>Isuzu</h3><p>D-Max, KB, N-Series, F-Series</p></div>
+    </a>
+    <a href="catalog.html?q=ford" class="cat-tile">
+      <img src="https://images.unsplash.com/photo-1605893477799-b99e3b8b93fe?auto=format&fit=crop&w=800&q=80" alt="Ford vehicle">
+      <div class="body"><h3>Ford</h3><p>Ranger, Everest, Transit, F-150</p></div>
+    </a>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">How it works</div>
+  <div class="section-sub">Four steps from enquiry to part in hand.</div>
+  <div class="grid4">
+    <div class="card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=600&q=80" alt="Find the part">
+      <h3>1. Find the part</h3>
+      <p>Use the fitment finder, search by part number, or call your nearest branch.</p>
+    </div>
+    <div class="card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=600&q=80" alt="Get a quote">
+      <h3>2. Get a quote</h3>
+      <p>We confirm availability, price and delivery timing. Trade accounts see their rate immediately.</p>
+    </div>
+    <div class="card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=600&q=80" alt="Place order">
+      <h3>3. Place the order</h3>
+      <p>Order online, by phone or at the counter. We hold stock or bring it in from a regional branch.</p>
+    </div>
+    <div class="card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=600&q=80" alt="Collect or delivery">
+      <h3>4. Collect or delivery</h3>
+      <p>Collect at your branch or arrange delivery within our regional network.</p>
+    </div>
   </div>
 </section>
 
@@ -69,6 +219,21 @@
 </section>
 
 <section>
+  <div class="section-title">Sourcing and warranty</div>
+  <div class="grid2">
+    <div>
+      <p style="color:#5a6b82;margin-bottom:14px">We buy directly from manufacturers, not through third-party resellers. That keeps the product chain short and the warranty reliable.</p>
+      <p style="color:#5a6b82;margin-bottom:14px">Every genuine part carries a 25,000-kilometre warranty. Warranty claims are handled at your nearest branch, in person or through your trade account manager.</p>
+      <p style="color:#5a6b82">Where a genuine part is not required, we also stock premium aftermarket equivalents for cost-sensitive repairs.</p>
+      <p style="margin-top:18px"><a href="about.html" class="btn btn-outline">More about us</a></p>
+    </div>
+    <div>
+      <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=800&q=80" alt="Genuine engine part" style="border-radius:10px">
+    </div>
+  </div>
+</section>
+
+<section>
   <div class="section-title">Why TAG-LOCOMOTIVES</div>
   <div class="section-sub">Direct sourcing, genuine parts and a warranty you can rely on.</div>
   <div class="stats">
@@ -76,6 +241,76 @@
     <div class="stat"><b>30+</b><span>Branches across 4 countries</span></div>
     <div class="stat"><b>25,000 km</b><span>Parts warranty</span></div>
     <div class="stat"><b>40+ yrs</b><span>Regional experience</span></div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">Our network</div>
+  <div class="section-sub">Branch coverage across four countries.</div>
+  <div class="grid4">
+    <div class="card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1573165231977-3f0e27806045?auto=format&fit=crop&w=800&q=80" alt="Gaborone">
+      <h3>Botswana</h3>
+      <p>18 branches, including the head office in Gaborone.</p>
+    </div>
+    <div class="card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=800&q=80" alt="Namibia">
+      <h3>Namibia</h3>
+      <p>12 branches serving the central and coastal regions.</p>
+    </div>
+    <div class="card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80" alt="Mozambique">
+      <h3>Mozambique</h3>
+      <p>Branches in Maputo and Matola.</p>
+    </div>
+    <div class="card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1571770095004-6b61b1cf308a?auto=format&fit=crop&w=800&q=80" alt="Zimbabwe">
+      <h3>Zimbabwe</h3>
+      <p>Bulawayo branch, opened in 2016.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">Common questions</div>
+  <div class="section-sub">Short answers to the questions we hear most at the counter.</div>
+  <div class="grid2">
+    <div class="card">
+      <h3>Do you sell to the public or only to workshops?</h3>
+      <p>Both. Anyone can buy at the retail price. Workshops and fleet operators can apply for a trade account to receive discounted pricing and credit terms.</p>
+    </div>
+    <div class="card">
+      <h3>How do I know the part fits my vehicle?</h3>
+      <p>Use the fitment finder on this page, or send us the vehicle's make, model, year and VIN. We confirm the exact part before you order.</p>
+    </div>
+    <div class="card">
+      <h3>Is the warranty valid across the region?</h3>
+      <p>Yes. The 25,000 km warranty applies at any branch in Botswana, Namibia, Mozambique or Zimbabwe, regardless of where the part was purchased.</p>
+    </div>
+    <div class="card">
+      <h3>How long does delivery take?</h3>
+      <p>Parts in stock at your local branch can usually be collected the same day. Inter-branch transfers typically take 1 to 3 business days depending on the route.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">Stay informed</div>
+  <div class="section-sub">Occasional updates on new stock and branch openings. No spam.</div>
+  <form class="contact-form" data-fake-submit style="max-width:520px">
+    <div><label>Email</label><input type="email" placeholder="you@example.com" required></div>
+    <button type="submit" class="btn btn-primary">Subscribe</button>
+  </form>
+</section>
+
+<section>
+  <div class="trade">
+    <div>
+      <span class="badge">NOT SURE WHICH PART YOU NEED</span>
+      <h2>Send us the make and model.</h2>
+      <p>Send a photo of the part, a VIN, or the registration number and we will confirm the correct part.</p>
+    </div>
+    <a href="contact.html" class="btn btn-navy">Ask Us</a>
   </div>
 </section>
 
