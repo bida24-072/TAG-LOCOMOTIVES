@@ -9,7 +9,7 @@
 <body>
 
 <div class="topbar">
-  <div>🇧🇼 Botswana · 🇳🇦 Namibia · 🇲🇿 Mozambique · 🇿🇼 Zimbabwe</div>
+  <div>Botswana · Namibia · Mozambique · Zimbabwe</div>
   <div><a href="branches.html">Branch Locator</a> · <a href="trade.html">Trade Login</a> · <a href="contact.html">Help</a></div>
 </div>
 
@@ -36,9 +36,34 @@
 </div>
 
 <section>
+  <div class="slideshow">
+    <div class="slide active">
+      <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1400&q=80" alt="Head office reception">
+      <div class="caption"><h3>Head office</h3><p>Gaborone, Botswana. Open Monday to Saturday.</p></div>
+    </div>
+    <div class="slide">
+      <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1400&q=80" alt="Team meeting">
+      <div class="caption"><h3>Talk to our team</h3><p>Counter staff, trade account managers and warehouse supervisors.</p></div>
+    </div>
+    <div class="slide">
+      <img src="https://images.unsplash.com/photo-1587560699334-cc4ff634909a?auto=format&fit=crop&w=1400&q=80" alt="Customer phone call">
+      <div class="caption"><h3>Phone and email</h3><p>Part enquiries answered during business hours, every weekday.</p></div>
+    </div>
+    <div class="slide">
+      <img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=1400&q=80" alt="Delivery van">
+      <div class="caption"><h3>Deliveries</h3><p>Branch pickup or delivery to workshops within our regional network.</p></div>
+    </div>
+    <button class="prev" aria-label="Previous slide">‹</button>
+    <button class="next" aria-label="Next slide">›</button>
+    <div class="dots"></div>
+  </div>
+</section>
+
+<section>
   <div class="grid2">
     <div>
       <div class="section-title">Send a Message</div>
+      <p style="color:#5a6b82;font-size:14px;margin-bottom:16px">Fill in the form below and we will respond within one business day. For urgent part enquiries, call your nearest branch.</p>
       <form class="contact-form" data-fake-submit>
         <div><label>Full Name</label><input type="text" required></div>
         <div><label>Email</label><input type="email" required></div>
@@ -55,28 +80,68 @@
             <option>Part Enquiry</option><option>Request a Quote</option><option>Order Status</option><option>Trade Account</option><option>Other</option>
           </select>
         </div>
-        <div><label>Message</label><textarea required></textarea></div>
+        <div><label>Message</label><textarea required placeholder="Include part number, vehicle make and model if relevant."></textarea></div>
         <button type="submit" class="btn btn-primary">Send Message</button>
       </form>
     </div>
+
     <div>
       <div class="card" style="margin-bottom:14px">
+        <img class="card-img" src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=80" alt="Head office building">
         <h3 style="margin-bottom:10px">Head Office</h3>
         <p>Plot 1234, Industrial Crescent<br>Gaborone, Botswana</p>
       </div>
       <div class="card" style="margin-bottom:14px">
+        <img class="card-img" src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=80" alt="Phone support team">
         <h3 style="margin-bottom:10px">Phone</h3>
-        <p>+267 000 0000</p>
+        <p>+267 391 0000</p>
+        <p style="font-size:12px;margin-top:4px">Counter and parts enquiries</p>
       </div>
       <div class="card" style="margin-bottom:14px">
+        <img class="card-img" src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=80" alt="Email on laptop">
         <h3 style="margin-bottom:10px">Email</h3>
         <p>info@taglocomotives.co.bw</p>
+        <p style="font-size:12px;margin-top:4px">General and quote enquiries</p>
       </div>
       <div class="card">
+        <img class="card-img" src="https://images.unsplash.com/photo-1521737852567-6949f3f9f2b5?auto=format&fit=crop&w=800&q=80" alt="Clock and calendar">
         <h3 style="margin-bottom:10px">Hours</h3>
         <p>Mon–Fri: 8:00–17:00<br>Sat: 8:00–13:00<br>Sun: Closed</p>
       </div>
     </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">How to reach us</div>
+  <div class="section-sub">Three ways to contact TAG-LOCOMOTIVES.</div>
+  <div class="grid3">
+    <div class="card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80" alt="Branch counter">
+      <h3>Visit a branch</h3>
+      <p>Find your nearest counter and speak to a parts specialist. See <a href="branches.html" style="color:#e63946;font-weight:600">Branch Locator</a>.</p>
+    </div>
+    <div class="card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1587560699334-cc4ff634909a?auto=format&fit=crop&w=800&q=80" alt="Phone call">
+      <h3>Call us</h3>
+      <p>Parts enquiries and quotes. Weekdays 8:00–17:00, Saturday 8:00–13:00.</p>
+    </div>
+    <div class="card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80" alt="Email">
+      <h3>Email us</h3>
+      <p>Send part numbers, a photo or a VIN and we will confirm availability.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="trade">
+    <div>
+      <span class="badge">FOR WORKSHOPS AND FLEETS</span>
+      <h2>Open a trade account.</h2>
+      <p>Trade pricing, credit terms and a dedicated account manager for approved workshops and fleet operators.</p>
+    </div>
+    <a href="trade.html" class="btn btn-navy">Apply for a Trade Account</a>
   </div>
 </section>
 
